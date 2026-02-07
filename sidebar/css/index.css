@@ -1,0 +1,193 @@
+* {
+	padding: 0;
+	margin: 0;
+	border: 0;
+}
+
+*,
+*::before,
+*:after {
+	-moz-box-sizing: border-box;
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box;
+}
+
+:focus,
+:active {
+	outline: none;
+}
+
+a:focus,
+a:active {
+	outline: none;
+}
+
+nav,
+footer,
+header,
+aside {
+	display: block;
+}
+
+html,
+body {
+	height: 100%;
+	width: 100%;
+	font-size: 100%;
+	line-height: 1;
+	font-size: 14px;
+	-ms-text-size-adjust: 100%;
+	-moz-text-size-adjust: 100%;
+}
+
+input,
+button,
+textarea {
+	font-family: inherit;
+}
+
+input::-ms-clear {
+	display: none;
+}
+
+button {
+	cursor: pointer;
+}
+
+button::-moz-focus-inner {
+	padding: 0;
+	border: 0;
+}
+
+a,
+a:visited {
+	text-decoration: none;
+}
+
+ul li {
+	list-style: none;
+}
+
+img {
+	vertical-align: top;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	font-size: inherit;
+	font-weight: 400;
+}
+
+/* Тут вродь все зрозуміло підписано, старавася щоб можна було код мій відшифровать) */
+body {
+	display: flex;
+	flex-flow: row nowrap;
+	font-family: 'Montserrat';
+	font-size: 16px;
+}
+
+a {
+	color: white;
+}
+
+.sidebar {
+	color: white;
+	display: flex;
+	flex-direction: column;
+	height: 100vh;
+	overflow-y: auto;
+	overflow-x: hidden;
+	width: 18rem;
+	background-color: rgb(111, 111, 111);
+}
+
+.sidebar h3 {
+	font-size: 20px;
+	margin: 0 0 1.4rem 0.6rem;
+}
+
+.sidebar a {
+	padding: 0.45rem 0 0.45rem 0.6rem;
+	width: 18rem;
+}
+
+a:hover {
+	background-color: rgb(131, 131, 131);
+}
+
+.sidebar section {
+	display: flex;
+	flex-direction: column;
+	margin: 0 auto 2.2rem 0;
+}
+
+.sidebar .h3 {
+	text-transform: uppercase;
+}
+
+.search-bar {
+	margin: 0 0 0 0.6rem;
+}
+
+.search {
+	margin: 2rem 0 0 0;
+	height: 2.5rem;
+	padding: 0 0 0 0.2rem;
+	width: 15.5rem;
+	border: 1px solid rgb(190, 190, 190);
+	border-radius: 3px;
+}
+
+.page {
+	padding: 1rem;
+	flex: 1;
+	line-height: 1.2
+}
+
+.page h1 {
+	font-size: 17px;
+	font-weight: bold;
+	margin: 0 0 2rem 0;
+}
+
+.page p {
+	margin: 0 0 0.8rem 0;
+}
+
+.page a {
+	color: rgb(79, 93, 139);
+}
+
+.focus-page {
+	background-color: rgb(82, 82, 82);
+}
+
+@media (max-width: 640px) {
+	body {
+		flex-flow: row wrap;
+	}
+
+	.sidebar {
+		display: flex;
+		height: max-content;
+		overflow: hidden;
+		width: 100%;
+		border-bottom: 3px solid rgb(209, 209, 209);
+	}
+
+	.sidebar section {
+		margin: 0 auto 2.2rem auto;
+	}
+
+	.page {
+		margin: 4rem 0 0 0;
+	}
+
+	.focus-page {
+		background-color: rgb(131, 131, 131);
+	}
+}
